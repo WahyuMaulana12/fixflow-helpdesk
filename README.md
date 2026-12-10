@@ -1,58 +1,52 @@
-<p align="center"><a href="https://laravel.com" target="_blank"><img src="https://raw.githubusercontent.com/laravel/art/master/logo-lockup/5%20SVG/2%20CMYK/1%20Full%20Color/laravel-logolockup-cmyk-red.svg" width="400" alt="Laravel Logo"></a></p>
+# FixFlow – IT Helpdesk & Ticketing System
 
-<p align="center">
-<a href="https://github.com/laravel/framework/actions"><img src="https://github.com/laravel/framework/workflows/tests/badge.svg" alt="Build Status"></a>
-<a href="https://packagist.org/packages/laravel/framework"><img src="https://img.shields.io/packagist/dt/laravel/framework" alt="Total Downloads"></a>
-<a href="https://packagist.org/packages/laravel/framework"><img src="https://img.shields.io/packagist/v/laravel/framework" alt="Latest Stable Version"></a>
-<a href="https://packagist.org/packages/laravel/framework"><img src="https://img.shields.io/packagist/l/laravel/framework" alt="License"></a>
-</p>
+**FixFlow** adalah aplikasi web **IT Helpdesk & Service Desk** modern yang dirancang untuk mempermudah pelaporan kendala teknis internal perusahaan serta pelacakan progres penyelesaiannya secara *real-time*.
 
-## About Laravel
+Aplikasi ini mengadopsi arsitektur **Dual-Interface** bertema terang (*clean light UI*) yang menyeimbangkan kemudahan penggunaan bagi karyawan dengan panel manajemen yang terstruktur bagi tim IT.
 
-Laravel is a web application framework with expressive, elegant syntax. We believe development must be an enjoyable and creative experience to be truly fulfilling. Laravel takes the pain out of development by easing common tasks used in many web projects, such as:
+---
 
-- [Simple, fast routing engine](https://laravel.com/docs/routing).
-- [Powerful dependency injection container](https://laravel.com/docs/container).
-- Multiple back-ends for [session](https://laravel.com/docs/session) and [cache](https://laravel.com/docs/cache) storage.
-- Expressive, intuitive [database ORM](https://laravel.com/docs/eloquent).
-- Database agnostic [schema migrations](https://laravel.com/docs/migrations).
-- [Robust background job processing](https://laravel.com/docs/queues).
-- [Real-time event broadcasting](https://laravel.com/docs/broadcasting).
+## ✨ Fitur Utama
 
-Laravel is accessible, powerful, and provides tools required for large, robust applications.
+### 1. Portal Layanan Publik (Tanpa Perlu Login)
+- **Pembuatan Tiket Cepat:** Karyawan dapat melaporkan kendala perangkat keras, jaringan/Wi-Fi, perangkat lunak, maupun akun dengan melampirkan foto bukti (*screenshot*).
+- **Nomor Tiket Otomatis:** Sistem menghasilkan kode pelacakan unik secara berurutan (format: `HD-YYYY-001`).
+- **Live Ticket Tracker:** Pelacakan status tiket (*Open*, *In Progress*, *Resolved*, *Closed*) lengkap dengan riwayat diskusi dua arah antara pelapor dan teknisi IT.
+- **Informasi Target SLA:** Menampilkan standar waktu respons layanan berdasarkan kategori kendala.
 
-## Learning Laravel
+### 2. Dashboard Admin & Teknisi (Filament Panel)
+- **Statistik Operasional Real-Time:** Ringkasan jumlah tiket masuk (*Open*), sedang ditangani (*In Progress*), dan selesai (*Resolved*).
+- **Manajemen Tiket & Penugasan:** Pengaturan tingkat prioritas (*Low*, *Medium*, *High*, *Urgent*), perubahan status penanganan, serta penugasan teknisi penanggung jawab.
+- **Diskusi Terintegrasi:** Tim IT dapat membalas pesan pelapor langsung dari halaman pengelolaan tiket.
+- **Master Data:** Pengelolaan data Divisi/Departemen dan Kategori Kendala beserta target SLA.
 
-Laravel has the most extensive and thorough [documentation](https://laravel.com/docs) and video tutorial library of all modern web application frameworks, making it a breeze to get started with the framework.
+---
 
-In addition, [Laracasts](https://laracasts.com) contains thousands of video tutorials on a range of topics including Laravel, modern PHP, unit testing, and JavaScript. Boost your skills by digging into our comprehensive video library.
+## 📸 Pratinjau Antarmuka
 
-You can also watch bite-sized lessons with real-world projects on [Laravel Learn](https://laravel.com/learn), where you will be guided through building a Laravel application from scratch while learning PHP fundamentals.
+### 1. Portal Layanan Publik & Form Laporan
+![Portal Layanan Publik](screenshots/portal-home.jpg)
 
-## Agentic Development
+### 2. Dashboard Statistik Operasional IT
+![Dashboard Admin](screenshots/admin-dashboard.png)
 
-Laravel's predictable structure and conventions make it ideal for AI coding agents like Claude Code, Cursor, and GitHub Copilot. Install [Laravel Boost](https://laravel.com/docs/ai) to supercharge your AI workflow:
+### 3. Manajemen Daftar Tiket Kendala
+![Daftar Tiket Kendala](screenshots/admin-tickets.png)
 
-```bash
-composer require laravel/boost --dev
+---
 
-php artisan boost:install
-```
+## 🛠️ Teknologi yang Digunakan
 
-Boost provides your agent 15+ tools and skills that help agents build Laravel applications while following best practices.
+- **Backend:** PHP 8.3+, Laravel 11
+- **Admin Panel:** Filament v5 (Custom Light Theme)
+- **Frontend Portal:** Blade, Tailwind CSS
+- **Database:** SQLite
 
-## Contributing
+---
 
-Thank you for considering contributing to the Laravel framework! The contribution guide can be found in the [Laravel documentation](https://laravel.com/docs/contributions).
+## 🚀 Panduan Instalasi Lokal
 
-## Code of Conduct
-
-In order to ensure that the Laravel community is welcoming to all, please review and abide by the [Code of Conduct](https://laravel.com/docs/contributions#code-of-conduct).
-
-## Security Vulnerabilities
-
-If you discover a security vulnerability within Laravel, please send an e-mail to Taylor Otwell via [taylor@laravel.com](mailto:taylor@laravel.com). All security vulnerabilities will be promptly addressed.
-
-## License
-
-The Laravel framework is open-sourced software licensed under the [MIT license](https://opensource.org/licenses/MIT).
+1. **Clone repositori ini**
+   ```bash
+   git clone [https://github.com/WahyuMaulana12/fixflow-helpdesk.git](https://github.com/WahyuMaulana12/fixflow-helpdesk.git)
+   cd fixflow-helpdesk
