@@ -25,7 +25,7 @@ Aplikasi ini mengadopsi arsitektur **Dual-Interface** bertema terang (*clean lig
 ## 📸 Pratinjau Antarmuka
 
 ### 1. Portal Layanan Publik & Form Laporan
-![Portal Layanan Publik](screenshots/portal-home.jpg)
+![Portal Layanan Publik](screenshots/portal-home.png)
 
 ### 2. Dashboard Statistik Operasional IT
 ![Dashboard Admin](screenshots/admin-dashboard.png)
